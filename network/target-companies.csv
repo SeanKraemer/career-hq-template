@@ -1,0 +1,3 @@
+company,comp_tier,allowed,values_tier,location_fit,notes
+Example Corp,T1,yes,aim,remote + local office,"Replace with your researched list. comp_tier: T1 (top-of-market) / T2 / T3 / TBD. values_tier: aim / strong / apply / red_flag / avoid. allowed: no only for avoid."
+Example Trading Co,,no,avoid,local,"EXCLUDED — example of a hard-no row kept as a reminder to filter these out; see CLAUDE.md constraints."

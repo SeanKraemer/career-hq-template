@@ -1,0 +1,13 @@
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex*
+.DS_Store
+.claude/
+
+# Network/outreach: LinkedIn export + derived files are third-party PII (names,
+# emails, employers). Local-only — never committed. Only network/ tooling is tracked.
+network/_local/
+Connections.csv
+Basic_LinkedIn_Data_Export*.zip

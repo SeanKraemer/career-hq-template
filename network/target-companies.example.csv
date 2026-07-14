@@ -1,0 +1,5 @@
+company,comp_tier,allowed,values_tier,location_fit,notes
+Example Big Tech,T1,yes,aim,local office + remote,Top target; FILL comp_tier evidence from levels.fyi
+Example Startup,TBD,yes,strong,remote-friendly,FILL comp_tier from levels.fyi; strong eng brand
+Example Local Co,TBD,yes,apply,local HQ,Local employer; FILL comp
+Example Trading Co,,no,avoid,local,EXCLUDED — example hard-no row per CLAUDE.md constraints (kept only as a reminder to filter these out)

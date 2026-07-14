@@ -1,0 +1,50 @@
+% Cover letter template — career-hq
+% Tailoring sessions edit ONLY inside the %% === TAILOR ... === fences.
+% Compile: tectonic cover-letter.tex   (or `make cover` / `make app` from repo root)
+\documentclass{resume}
+
+%% === PERSONALIZE: fill these in once (keep in sync with resume/resume.tex) ===
+\newcommand{\FullName}{Your Name}
+\newcommand{\YourCity}{City, ST}
+\newcommand{\YourPhone}{+1 (555) 555-5555}
+\newcommand{\YourEmail}{you@example.com}
+\newcommand{\YourLinkedIn}{linkedin.com/in/your-handle}
+\newcommand{\YourGitHub}{github.com/your-handle}
+%% === END PERSONALIZE ===
+
+%% === TAILOR: VARIABLES ===
+\newcommand{\Company}{Example Company}
+\newcommand{\Role}{Example Role Title}
+\newcommand{\HiringContact}{Hiring Team}
+\newcommand{\AppDate}{\today}
+%% === END TAILOR: VARIABLES ===
+
+\hypersetup{pdftitle={\FullName{} --- Cover Letter}, pdfauthor={\FullName}}
+
+\begin{document}
+\letterstyle
+
+\resumeheader{\FullName}{\YourCity}{\YourPhone}{\YourEmail}{\YourLinkedIn}{\YourGitHub}
+
+\letterdateline{\AppDate}
+
+Dear \HiringContact,
+
+%% === TAILOR: HOOK (why this company/role — 3-5 sentences, replace everything in this block) ===
+I'm writing to apply for the \Role{} position at \Company. [Why this company, specifically:
+their product, mission, team, or technology, tied to a genuine interest of yours. Mirror the
+JD's framing. Never generic flattery.]
+%% === END TAILOR: HOOK ===
+
+%% === TAILOR: EVIDENCE (matching experience — 4-7 sentences, replace everything in this block) ===
+[The 2--3 proof points most relevant to this JD, drawn from resume/experience-bank.md.
+Lead with your strongest role-relevant evidence. Every number must exist in the
+experience-bank facts ledger.]
+%% === END TAILOR: EVIDENCE ===
+
+I'd welcome the chance to talk about how I can contribute to \Company. Thank you for your
+time and consideration.
+
+\lettersignoff{\FullName}
+
+\end{document}

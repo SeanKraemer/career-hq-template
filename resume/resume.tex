@@ -1,0 +1,56 @@
+% Master resume — always one page, always sendable.
+% Bullet variants and the facts ledger live in experience-bank.md.
+% Compile: tectonic resume.tex   (or `make resume` from the repo root)
+\documentclass{resume}
+
+%% === PERSONALIZE: fill these in once, then delete this comment ===
+\newcommand{\FullName}{Your Name}
+\newcommand{\YourCity}{City, ST}
+\newcommand{\YourPhone}{+1 (555) 555-5555}
+\newcommand{\YourEmail}{you@example.com}
+\newcommand{\YourLinkedIn}{linkedin.com/in/your-handle}
+\newcommand{\YourGitHub}{github.com/your-handle}
+%% === END PERSONALIZE ===
+
+\hypersetup{pdftitle={\FullName{} --- Resume}, pdfauthor={\FullName}}
+
+\begin{document}
+
+\resumeheader{\FullName}{\YourCity}{\YourPhone}{\YourEmail}{\YourLinkedIn}{\YourGitHub}
+
+\section{Experience}
+
+\resumeentry{Employer Name}{City, ST}
+
+\resumesubentry{Most Recent Title}{Mon.\ 20XX -- Present}
+\begin{bullets}
+  \item Strongest, most role-relevant accomplishment first: what you built/changed, the technology,
+        and a concrete outcome (every number must exist in your experience-bank facts ledger)
+  \item Second bullet: action verb, specific system or artifact, measurable result where you have one
+  \item Third bullet: scope/ownership or collaboration story relevant to your target roles
+\end{bullets}
+
+\resumesubentry{Previous Title (same employer)}{Mon.\ 20XX -- Mon.\ 20XX}
+\begin{bullets}
+  \item One or two bullets for earlier roles; keep the page to your best material
+\end{bullets}
+
+\section{Projects}
+
+\project{Project Name}{Language, Framework}{github.com/your-handle/project-repo}
+\begin{bullets}
+  \item What it is and what's technically impressive about it, in one or two tight bullets
+\end{bullets}
+
+\section{Education}
+
+\resumeentry{University Name}{}
+\edentry{Degree (e.g. B.S.\ in Field)}{GPA X.XX/4.0 (omit if it doesn't help)}{May 20XX}
+
+\section{Skills}
+
+\skillline{Languages}{Python, SQL, ...}
+\skillline{Frameworks \& Tools}{...}
+\skillline{Systems \& Cloud}{...}
+
+\end{document}
